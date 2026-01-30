@@ -11,5 +11,5 @@ $GOPATH/bin/dc-template-linter ./Templates/*.json
 
 ## DCTL error codes explained
 
-In this wiki there are sub-pages such as [[DCTL1001]].
+In this wiki there are sub-pages such as [[DCTL1026]].
 These pages are long explanations that one is advised to consult if/when brief message from the tool is not obvious.
