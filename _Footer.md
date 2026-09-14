@@ -1,1 +1,1 @@
-See [Domain Connect Protocol - DNS provisioning between Services and DNS Providers](https://www.ietf.org/archive/id/draft-ietf-dconn-domainconnect-01.html) draft for more info.
+See [Domain Connect Protocol - DNS provisioning between Services and DNS Providers](https://www.ietf.org/archive/id/draft-ietf-dconn-domainconnect-03.html) draft for more info.
